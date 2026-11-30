@@ -99,7 +99,7 @@ The dashboard brings together the main findings from this analysis, covering top
 ## Repository Structure
 
 ```text
-Olist-Seller-Performance/
+Seller-Performance-Analysis-Olist-Dataset/
 ├── README.md
 ├── Seller Performance Analysis.ipynb
 └── Dashboard/
